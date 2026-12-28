@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Backrooms - Massive 2.5D Raycaster</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="game-container">
+  <canvas id="screen" width="480" height="300"></canvas>
+  <div id="vhs-overlay"></div>
+  <div id="zone-banner"></div>
+
+  <div id="hud">
+    <div class="hud-left">
+      <div><span class="rec-dot"></span>REC ● <span id="timer">00:00</span></div>
+      <div id="zone-label">ZONE: LEVEL 0 // CORRIDORS</div>
+      <div id="coords">POS: 0, 0</div>
+      <div class="bar-container"><div id="stamina-bar"></div></div>
+    </div>
+    <div class="hud-right" style="text-align:right;">
+      <div id="dist-indicator">EXIT: ???</div>
+      <div>[WASD] MOVE &nbsp; [SHIFT] RUN</div>
+      <div>[←/→] OR [MOUSE] TURN</div>
+      <div>[E] OPEN / ENTER DOOR</div>
+    </div>
+  </div>
+
+  <canvas id="minimap" width="144" height="144"></canvas>
+
+  <div id="overlay-screen">
+    <h1 id="title-text">THE BACKROOMS</h1>
+    <p id="desc-text">
+      A <strong>160×160 (100× larger)</strong> non-Euclidean complex.<br>
+      Explore endless yellow corridors, flooded <strong>Poolrooms</strong>, and a hidden<br>
+      <strong>Steel Door</strong> that opens into <strong>Square Corridors with infinite floors above and below</strong>.<br><br>
+      Click inside the screen to use Mouse Look, or press <strong>E</strong> near glowing doors.
+    </p>
+    <div class="legend">
+      <span>🟨 Yellow Corridors</span>
+      <span>🟦 Poolrooms</span>
+      <span>⬜ Infinite Atrium Door</span>
+      <span>🟩 Exit</span>
+    </div>
+    <button id="start-btn">ENTER COMPLEX</button>
+  </div>
+</div>
+
+<script src="game.js"></script>
+</body>
+</html>
