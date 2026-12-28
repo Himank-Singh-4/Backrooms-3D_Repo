@@ -5,7 +5,7 @@
   user-select: none;
 }
 
-body {
+body { 
   background: #080806;
   color: #e6d88a;
   font-family: 'Courier New', Courier, monospace;
@@ -15,6 +15,11 @@ body {
   justify-content: center;
   height: 100vh;
   overflow: hidden;
+}
+
+.home_page_image{
+    height: 90px;
+    width: auto;
 }
 
 #game-container {
